@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![CI](https://github.com/Saghar-Siddique/Price-Tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Saghar-Siddique/Price-Tracker/actions/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-47%20passing-brightgreen)](https://github.com/Saghar-Siddique/Price-Tracker/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-70%20passing-brightgreen)](https://github.com/Saghar-Siddique/Price-Tracker/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 **Never overpay again.** Track product prices across Pakistani stores over
@@ -24,7 +24,7 @@ anyone who wants to buy at the right moment.
 - 📊 **Streamlit dashboard** — product table, Plotly trend charts with target-price line, alerts panel
 - 🔔 **Smart alerts** — price-drop % vs last check, plus target-price hits
 - 🖥️ **Full CLI** — add / list / remove / check / history / report
-- 🧪 **Tested** — 69 pytest tests with fixture-based scraper tests (no network in tests); CI runs the suite on every push and PR
+- 🧪 **Tested** — 70 pytest tests with fixture-based scraper tests (no network in tests); CI runs the suite on every push and PR
 
 ## Supported stores
 
