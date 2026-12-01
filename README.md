@@ -13,6 +13,8 @@ price drops or when your target price is hit.
 
 🔗 **Live Demo:** [price-tracker-saghar.streamlit.app](https://price-tracker-saghar.streamlit.app/)
 
+🤖 **Also on Agensi:** [Daraz Price Tracker](https://www.agensi.io/skills/daraz-price-tracker) — the same Daraz price tracking as an AI-agent skill ($9.99 one-time): exact selling prices, full local price history, and drop/target alerts inside any MCP agent.
+
 **Perfect for:** bargain hunters, resellers tracking competitor prices, and
 anyone who wants to buy at the right moment.
 
